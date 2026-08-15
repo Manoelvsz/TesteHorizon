@@ -38,7 +38,7 @@ findAll() {
 }
 
 findById(id) {
-    return this.tasks.find(task => task.id === id);
+    return this.tasks.find(task => task.id === Number(id));
 }
 
 create(title, description) {
