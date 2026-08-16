@@ -1,15 +1,12 @@
 import axios from "axios";
 
-//* Instância axios já configurada com a URL base do backend se o endereço do
- backend mudar um dia, só precisa alterar aqui.*//
+// Instância axios já configurada com a URL base do backend se o endereço do backend mudar um dia, só precisa alterar aqui.
 
 const api = axios.create({
   baseURL: "http://localhost:3001/api",
 });
 
-// Cada função representa uma ação possível sobre o recurso "tasks".
-// Os componentes não sabem que existe axios por trás — eles só chamam
-// essas funções e recebem os dados prontos (ou um erro).
+// Cada função representa uma ação possível sobre o recurso "tasks", essas funções e recebem os dados prontos (ou um erro).
 
 export function getTasks() {
   return api.get("/tasks").then((response) => response.data);
