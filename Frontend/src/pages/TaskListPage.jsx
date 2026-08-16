@@ -1,4 +1,3 @@
-// src/pages/TaskListPage.jsx
 import { useState } from "react";
 import { useTasks } from "../hooks/useTasks";
 import Header from "../components/Header";
@@ -43,13 +42,11 @@ function TaskListPage() {
   }
 
   return (
-    // h-screen + flex-col: a página inteira tem a altura exata da tela,
-    // dividida em duas partes (header de tamanho natural + área de scroll).
+    // h-screen + flex-col: a página inteira tem a altura exata da tela, dividida em duas partes (header de tamanho natural + área de scroll).
     <div className="flex h-screen flex-col bg-slate-50">
       <Header onAddClick={openCreateForm} />
 
-      {/* flex-1 faz esta área ocupar todo o espaço restante depois do header;
-          overflow-y-auto é o que cria o scroll PRÓPRIO dela, isolado do resto. */}
+      {/* flex-1 faz esta área ocupar todo o espaço restante depois do header; overflow-y-auto é o que cria o scroll  próprio  dela, isolado do resto. */}
       <main className="flex-1 overflow-y-auto px-4 py-8">
         <div className="mx-auto max-w-2xl">
           {loading && <LoadingSpinner />}
